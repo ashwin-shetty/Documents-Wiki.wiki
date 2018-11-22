@@ -18,14 +18,14 @@
  #### 6. Command to run Tomcat Container
     docker run -it --rm tomcat:8.0
 
- #### 7. Command to run Tomcat Container and map to Computer Port
+ #### 7. Command to run Tomcat and map to local Computer Port
     docker run -it --rm -p 8888:8080 tomcat:8.0
 
  #### 8. Command to get the Tomcat Docker IP to access tomcat in browser 
     docker inspect tender_joliot | grep "IPAddress"
  ###### Note : tender_joliot is the Container Name, We can also use container id.
 
- #### 9. Command to run multiple Instance of Tomcat Server Container and map to local Computer Port
+ #### 9. Command to run multiple Instance of Tomcat Server and map to local Computer Port
     docker run -it --rm -p 8888:8080 --name devTomcat tomcat:8.0
     docker run -it --rm -p 8889:8080 --name qaTomcat tomcat:8.0
  ###### Note : devTomcat and qaTomcat are container name and First instance is mapped 8888 port and second one to 8889 port
