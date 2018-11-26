@@ -1,3 +1,4 @@
+****Pivotal Commands****
 #### 1.  Command to push application without starting it  
     cf push appName -p ./app-0.01.snapshot.jar -m 512M --random-route --no-start 
  ###### push is used deploy application
@@ -82,7 +83,7 @@
         cf push -b -> used to deploy application with build pack specified
 	cf buildpacks -> get list of build packs
 
-[Heading](Page# 1.  Command to push application without starting it)
+[#Pivotal Commands|Contents]
 #### 22.Buildpacks and Service Brokers: Buildpack - Recap
 	cf restart empApps -> restart the applications
 
