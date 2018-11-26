@@ -82,12 +82,9 @@
         cf push -b -> used to deploy application with build pack specified
 	cf buildpacks -> get list of build packs
 
-[[Buildpacks and Service Brokers: Buildpack|internal-ref]]
+[Heading](Page# 1.  Command to push application without starting it)
 #### 22.Buildpacks and Service Brokers: Buildpack - Recap
 	cf restart empApps -> restart the applications
 
 #### 23. Command used to get information endpoint,user,org and space
        cf t
-== Section ==
-=== Subsection ===
-==== Sub-subsection ====
