@@ -82,6 +82,7 @@
         cf push -b -> used to deploy application with build pack specified
 	cf buildpacks -> get list of build packs
 
+[[#toc|Contents]]
 #### 22.Buildpacks and Service Brokers: Buildpack - Recap
 	cf restart empApps -> restart the applications
 
