@@ -29,7 +29,11 @@
     docker run -it --rm -p 8888:8080 --name devTomcat tomcat:8.0
     docker run -it --rm -p 8889:8080 --name qaTomcat tomcat:8.0
  ###### Note : devTomcat and qaTomcat are container name and First instance is mapped 8888 port and second one to 8889 port
-
+#### 10. Command to stop Docker Container
+docker stop dreamy_pike
+#### 11. Command to remove Docker Container
+docker rm dreamy_pikecon
+###### Note : We need to stop container before removing it. Stop and Remove can have parameter as Container Id or Container Name
 ****Docker SpringBoot HelloWorld****
  #### 1. Clone GIT SpringBoot Repository Project in Eclipse or IntelliJ IDE
      git clone https://github.com/spring-guides/gs-spring-boot-docker.git
