@@ -29,3 +29,11 @@
     docker run -it --rm -p 8888:8080 --name devTomcat tomcat:8.0
     docker run -it --rm -p 8889:8080 --name qaTomcat tomcat:8.0
  ###### Note : devTomcat and qaTomcat are container name and First instance is mapped 8888 port and second one to 8889 port
+
+****Docker SpringBoot HelloWorld****
+ #### 1. Clone GIT SpringBoot Repository Project in Eclipse or IntelliJ IDE
+     git clone https://github.com/spring-guides/gs-spring-boot-docker.git
+ #### 2. Excecute Below Command
+     mvn clean
+     mvn install dockerfile:build
+###### Note : Use Java 8 for compiling application, Java 10 throws error like "Caused by: java.lang.ClassNotFoundException: javax.activation.DataSource"
