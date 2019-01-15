@@ -2,6 +2,7 @@
  1.   [Basic Commands](#1--command-to-push-application-without-starting-it)
  1.   [Log Commands](#2-command-to-log-command)
 
+### 1. Basic Commands
 #### 1.  Command to push application without starting it  
     cf push appName -p ./app-0.01.snapshot.jar -m 512M --random-route --no-start 
  ###### push is used deploy application
@@ -9,6 +10,8 @@
  ###### --random-route to specify  route automatically
  ###### --no-start  Not to start application by default
 	
+
+### 2. Log Commands
 #### 2. Command to log command
 	 cf logs  appName
 	
