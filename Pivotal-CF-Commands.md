@@ -1,6 +1,6 @@
 [Contents](#)
- 1.   [Basic Commands](#1--command-to-push-application-without-starting-it)
- 1.   [Log Commands](#2-command-to-log-command)
+ 1.   [Basic Commands](#1-basic-commands)
+ 1.   [Log Commands](#2-log-commands)
 
 ### 1. Basic Commands
 #### 1.  Command to push application without starting it  
