@@ -20,3 +20,9 @@
 
  #### 7. Searching in Directory with File Extension and Without File Name
     grep  -iw "Post_Code" /u01/app/oracle/fusion/user_projects/domains/qaserver/servers/clustername/logs/*.out
+ 
+ #### 8. Logging all the line which does not contain  /192.168.1.1
+    tail -f /u01/app/servers/logs/app.log | grep -v "/192.168.1.1"
+
+ #### 9. Logging all the line which does not contain  /192.168.1.1 or com.ashu.app or Employee
+    tail -f /u01/app/servers/logs/app.log | grep -Ev "/192.168.1.1|com.ashu.app|Employee"
