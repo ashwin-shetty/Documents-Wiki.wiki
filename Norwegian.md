@@ -86,8 +86,14 @@
 | I don't understand | Jeg forstår ikke |
 
 
-
-
+æ, ø, å
+#### Lesson 4 
+| English | Norwegian |
+| --- | --- |
+| Help | Hjelpe |
+| Entrance | Inngang |
+| Toilet | Toalett |
+| Stop | Stoppe |
 
 ### Parts of Body 
 #### Lesson 1 
