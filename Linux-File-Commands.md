@@ -26,3 +26,8 @@
 
  #### 9. Logging all the line which does not contain  /192.168.1.1 or com.ashu.app or Employee
     tail -f /u01/app/servers/logs/app.log | grep -Ev "/192.168.1.1|com.ashu.app|Employee"
+
+ #### 10. Search and Replace 
+    grep -rl "orginal-string"  --exclude=\*.{log,out} | xargs sed -i 's/orginal-string/replaced-string/g'
+
+	
