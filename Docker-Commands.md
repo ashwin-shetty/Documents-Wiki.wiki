@@ -41,3 +41,7 @@ docker rm dreamy_pikecon
      mvn clean
      mvn install dockerfile:build
 ###### Note : Use Java 8 for compiling application, Java 10 throws error like "Caused by: java.lang.ClassNotFoundException: javax.activation.DataSource"
+
+#### Docker Compose Remove unused Containers
+     docker-compose rm -svf
+
