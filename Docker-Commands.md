@@ -22,7 +22,7 @@
     docker run -it --rm -p 8888:8080 tomcat:8.0
 
  #### 8. Command to get the Tomcat Docker IP to access tomcat in browser 
-    docker inspect tender_joliot | grep "IPAddress"
+    docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' tender_joliot
  ###### Note : tender_joliot is the Container Name, We can also use container id.
 
  #### 9. Command to run multiple Instance of Tomcat Server and map to local Computer Port
