@@ -22,7 +22,8 @@ In this example 0 is the Identity and lambda expression is Accumlator.
 **Filter()**
 is an intermediate operation of the stream interface that allows to filter elements with boolean output 
 ```java
-  List<Integer> oddNumberList = numbers.stream().filter(number -> number % 2 == 1).collect(Collectors.toList());
+  List<Integer> oddNumberList = numbers.stream().filter(number -> number % 2 == 1)
+                                       .collect(Collectors.toList());
   //Result : [13, 3, 3, 5, 3, 5]
 ```
 In this example if number % 2 is true then those numbers are filtered and using terminal operation collect, it is stored in List.
@@ -30,7 +31,8 @@ In this example if number % 2 is true then those numbers are filtered and using 
 **Map()**
 is an intermediate operation of the stream interface that return list of value  
 ```java
-  List<Integer> modResultList = numbers.stream().map(number -> number % 2).collect(Collectors.toList());
+  List<Integer> modResultList = numbers.stream().map(number -> number % 2)
+                                       .collect(Collectors.toList());
   //Result : [0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 1]
 ```
 
