@@ -8,8 +8,8 @@
 * [Java Streams][java-streams]
 
 **Others**
-* [Norwegian] [norwegian]
-* [C# Commands][home]
+* [Norwegian][norwegian]
+* [C# Commands][c#]
 
 [home]: https://github.com/ashwin-shetty/Documents-Wiki/wiki
 [docker]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Docker-Commands
