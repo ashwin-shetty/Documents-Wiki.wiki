@@ -1,3 +1,17 @@
+****Java Stream****   
+Stream API is used to process collections of objects. A stream can have multiple intermediate operation and one terminal operation.
+
+```java
+ Arrays.asList(4,6,8,10).stream().forEach(integer -> System.out.print(integer+ " "));
+```
+
+**Reduce** 
+stream allow to produce one single result from a sequence of elements. It contains
+ **Identity** – initial value of the reduction operation and the default result if the stream is empty.
+ **Accumulator** – a function that takes two parameters, a partial result of the reduce operator and the next element of the stream.
+```java
+  Integer sum = numbers.stream().reduce(0, (subTotal, number) -> subTotal + number);
+```
 
 public class Main {
 
