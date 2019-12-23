@@ -5,13 +5,36 @@ Stream API is used to process collections of objects. A stream can have multiple
  Arrays.asList(4,6,8,10).stream().forEach(integer -> System.out.print(integer+ " "));
 ```
 
-**Reduce** 
-stream allow to produce one single result from a sequence of elements. It contains
- **Identity** – initial value of the reduction operation and the default result if the stream is empty.
- **Accumulator** – a function that takes two parameters, a partial result of the reduce operator and the next element of the stream.
+```java
+ List<Integer> numbers = Arrays.asList(4,6,8,30,13,3,3,5,3,8,5);
+```
+**Reduce()** 
+allows to produce one single result from a sequence of elements. It contains two part
+ **Identity**  initial value of the reduction operation and also the default result if the stream is empty.
+ **Accumulator** a function that takes two parameters, a partial result of the reduce operator and the next element of the stream.
 ```java
   Integer sum = numbers.stream().reduce(0, (subTotal, number) -> subTotal + number);
+  //Result : 88
 ```
+In this example 0 is the Identity and lambda expression is Accumlator.
+
+
+**Filter()**
+is an intermediate operation of the stream interface that allows to filter elements with boolean output 
+```java
+  List<Integer> oddNumberList = numbers.stream().filter(number -> number % 2 == 1).collect(Collectors.toList());
+  //Result : [13, 3, 3, 5, 3, 5]
+```
+In this example if number % 2 is true then those numbers are filtered and using terminal operation collect, it is stored in List.
+
+**Map()**
+is an intermediate operation of the stream interface that return list of value  
+```java
+  List<Integer> modResultList = numbers.stream().map(number -> number % 2).collect(Collectors.toList());
+  //Result : [0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 1]
+```
+
+**Others** 
 
 public class Main {
 
