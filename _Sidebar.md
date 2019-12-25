@@ -7,6 +7,7 @@
 **Java**
 * [Java Streams][java-streams]
 * [Java Generics][java-generics]
+* [Java Threads][java-threads]
 
 **Others**
 * [Norwegian][norwegian]
@@ -19,4 +20,5 @@
 [pivotal]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Pivotal-CF-Commands
 [java-streams]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Java-Streams
 [java-generics]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Java-Generics 
+[java-threads]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Java-Threads
 [norwegian]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Norwegian
