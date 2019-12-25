@@ -87,10 +87,9 @@ public class GenericsWithMethodRunner {
 ### Generics With WildCard
 Wild card can be used in local and member variables. Producer Extends, Consumer Super
 
-"Producer Extends" - If you need a List to produce T values (you want to `read Ts` from the list),you need to declare it with ? extends T, e.g. List<? extends Integer>. But you cannot add to this list.
+Upper bounded wild card "Producer Extends" - If you need a List to produce T values (you want to `read Ts` from the list),you need to declare it with ? extends T, e.g. List<? extends Integer>. But you cannot add to this list.
 
 ```java
-    // Upper bounded wild card
     // Upper Bound is used for logic
     //This method is sum of any list which extends Number class
     // here ? is called as wild card
@@ -109,10 +108,9 @@ Wild card can be used in local and member variables. Producer Extends, Consumer 
         //Result : 7.0
 ```
 
-"Consumer Super" - If you need a List to consume T values (you want to `write Ts` into the list),you need to declare it with ? super T, e.g. List<? super Number>. But there are no guarantees what type of object you may read from this list.
+Lower bounded wild card "Consumer Super" - If you need a List to consume T values (you want to `write Ts` into the list),you need to declare it with ? super T, e.g. List<? super Number>. But there are no guarantees what type of object you may read from this list.
 
 ```java
-     // Lower bounded wild card
     // it is used to add different subtypes together
     static void addCoupleOfValues(List<? super Number> numbers) {
         numbers.add(1);
