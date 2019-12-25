@@ -6,6 +6,7 @@
 
 **Java**
 * [Java Streams][java-streams]
+* [Java Generics][java-generics]
 
 **Others**
 * [Norwegian][norwegian]
@@ -17,4 +18,5 @@
 [linux]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Linux-File-Commands
 [pivotal]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Pivotal-CF-Commands
 [java-streams]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Java-Streams
+[java-generics]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Java-Generics 
 [norwegian]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Norwegian
