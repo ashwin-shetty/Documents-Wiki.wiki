@@ -37,7 +37,7 @@ is an intermediate operation of the stream interface that return list of value
 ```
 
 **Others** 
-
+```java
 public class Main {
 
     public static void main(String[] args) {
@@ -187,4 +187,5 @@ class CustomFunction implements Function<String,String> {
     public String apply(String s) {
         return s.toLowerCase()+s.toUpperCase();
     }
-}`` ``
+}
+```
