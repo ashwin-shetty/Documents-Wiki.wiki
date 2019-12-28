@@ -1,4 +1,4 @@
-#### Java Imports
+### Java Imports
  1. **Default import** : String is in package java.lang. It is part of default import
 
 2. Best practice is to import specific class then using .*
@@ -22,7 +22,7 @@
 	sort(new ArrayList<String>());
 ```	
 
-#### Blocks
+### Blocks
 
 Any code between { } is called block.
 Use block even when there is a single statement.
@@ -74,7 +74,7 @@ c. **Blocks inside a method**
 
 ```
 
-#### Access Modifier 
+### Access Modifier 
 Type of access modifier
 1. public
 2. protected
