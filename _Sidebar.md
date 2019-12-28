@@ -8,6 +8,7 @@
 * [Java Streams][java-streams]
 * [Java Generics][java-generics]
 * [Java Threads][java-threads]
+* [Java Threads 2][java-concurrency]
 
 **Others**
 * [Norwegian][norwegian]
@@ -21,4 +22,5 @@
 [java-streams]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Java-Streams
 [java-generics]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Java-Generics 
 [java-threads]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Java-Threads
+[java-concurrency]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Java-Thread-Concurrency
 [norwegian]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Norwegian
