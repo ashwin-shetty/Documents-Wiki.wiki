@@ -104,6 +104,55 @@ package com.ashu.tips
 
 All variables  should be private other then variables which is declared as final.
 
+### Non-access modifiers
+* static modifier
+* final modifier
+
+#### Static Modifier 
+**Static Variable** : variable which are shared between multiple instance of the class (multiple objects).
+```java
+ public static int count = 0; 
+```
+
+**Static method** : static method are called using Class name , Even though it can also be called by instance.In static method, instance variables and methods cannot be called.
+```java
+Class A {
+          public static getCount(){
+             return count;
+          }
+}
+```
+```java
+A.getCount();
+```
+
+#### Final Modifier
+Final when used it is a non access modifier(it cannot be modified).A final class cannot be extended,  a final method cannot be overridden and final variable can be initialized at once.
+
+Final class cannot be inheritated (Extends). In Java, wrapper classes are declared as Final. 
+```java
+// Final Class
+final class FinalClass {
+
+}
+```
+```java
+// Final Method
+final public void doSomething(){
+}
+```
+```java
+// Final variable  : Value can be assigned to variable only once. It is called immutable programming.
+ final int i;
+ i =5; 
+```
+
+```java
+// final static variable
+// value is static so it shared by all instance and final so value cannot be overridden.
+// it has to be initialized while declaring or compile error
+public static final int MONTHS = 12;
+```
 ### Enum
 DayOfWeek is a built in enum which can be used as a reference for creating custom enums
 #### Basic Enum 
@@ -149,4 +198,46 @@ enum  Season {
         season = Season.valueOf("FALL");
         System.out.println(season.getValue());
         //Result : 3
+```
+
+### Nested Class
+Nested Class  : A class inside a class is called is nestted.
+Two types 
+1. Inner Class
+1. Static Nested class
+
+```java
+public class NestedClassRunner {
+
+    int i = 5;
+    static int j = 5;
+
+    //Inner Class
+    class InnerClass{
+        public int method() {
+            // static and instance variable of parent class can be accessed in inner class
+            i++;
+            return j++;
+        }
+    }
+
+    // Static nested Class
+    static class StaticNestedClass {
+        public int method(){
+            // i++; cannot access instance variable as this is a static class
+            return j++;
+        }
+    }
+}
+```
+```java
+        // Initializing nested Static class
+        NestedClassRunner.StaticNestedClass staticNestedClass = new NestedClassRunner.StaticNestedClass();
+        System.out.println(staticNestedClass.method());
+
+        // Initializing nested Inner class
+        // it cannot be done directly first we need to initialize parent class and then using it we initialize inner class
+        NestedClassRunner nestedClassRunner = new NestedClassRunner();
+        NestedClassRunner.InnerClass innerClass = nestedClassRunner.new InnerClass();
+        System.out.println(innerClass.method());
 ```
