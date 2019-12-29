@@ -103,3 +103,50 @@ package com.ashu.tips
 4. In Inherited class : Protected works and other modifier based on package  
 
 All variables  should be private other then variables which is declared as final.
+
+### Enum
+DayOfWeek is a built in enum which can be used as a reference for creating custom enums
+#### Basic Enum 
+```java
+enum  Season {
+    SUMMER,WINTER,FALL,SPRING;
+ // 0,1,2,3 - Ordinal values 
+}
+```
+```java
+        Season season = Season.SPRING;
+        System.out.println(season);
+        //Result : SPRING
+        season = Season.valueOf("SUMMER");
+        System.out.println(season);
+        //Result : SUMMER
+        // Ordinal values are based on position of enum starting from 0
+        System.out.println(Season.SUMMER.ordinal());
+        // Result : 0
+        System.out.println(Arrays.toString(Season.values()));
+        // Result : [SUMMER, WINTER, FALL, SPRING]
+```
+#### Enum with values, constructor and Method  
+```java
+enum  Season {
+    SUMMER(1),WINTER(2),FALL(3),SPRING(4);
+ // 0,1,2,3 - Ordinal values
+    private int value;
+    
+     Season(int value) {
+        this.value = value;
+    }
+    
+    public int getValue(){
+        return value;
+    }
+}
+```
+```java
+        Season season = Season.SPRING;
+        System.out.println(season);
+        //Result : SPRING
+        season = Season.valueOf("FALL");
+        System.out.println(season.getValue());
+        //Result : 3
+```
