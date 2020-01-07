@@ -10,6 +10,7 @@
 * [Java Threads][java-threads]
 * [Java Threads 2][java-concurrency]
 * [Java Miscellaneous][java-miscellaneous]
+* [Java Tools][java-tools]
 
 **Others**
 * [Norwegian][norwegian]
@@ -25,4 +26,5 @@
 [java-threads]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Java-Threads
 [java-concurrency]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Java-Thread-Concurrency
 [java-miscellaneous]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Java-Miscellaneous
+[java-tools]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Tools
 [norwegian]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Norwegian
