@@ -13,8 +13,10 @@
 * [Java Tools][java-tools]
 
 **Others**
+* [Oracle][oracle]
 * [Norwegian][norwegian]
 * [C# Commands][c#]
+
 
 [home]: https://github.com/ashwin-shetty/Documents-Wiki/wiki
 [docker]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Docker-Commands
@@ -28,3 +30,4 @@
 [java-miscellaneous]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Java-Miscellaneous
 [java-tools]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Tools
 [norwegian]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Norwegian
+[oracle]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Oracle-SQL
