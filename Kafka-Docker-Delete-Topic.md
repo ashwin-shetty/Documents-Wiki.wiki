@@ -12,7 +12,7 @@ cd $(find -name "kafka-topics.sh" | sed 's|/[^/]*$||')
 
 3. **List of topics**
 ```sh
-	 kafka-topics.sh --list --zookeeper localhost:2181
+kafka-topics.sh --list --zookeeper localhost:2181
 ```
 4. **Delete the topic**
 ```sh	 
