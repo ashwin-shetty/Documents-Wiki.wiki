@@ -75,6 +75,11 @@ yum groupinstall -y "Development Tools"
 yum groupinstall -y "X Window System" "MATE Desktop" 
 ``` 
 
+#### 12. Path of the Directory 
+``` 
+ echo $PWD
+``` 
+
 ****Linux Log Search Commands****
  #### 1. Content with trailing first 10 and last 10 lines 
     grep -B 10 -A 10 -iw "Post_Code" /logs/application.out
