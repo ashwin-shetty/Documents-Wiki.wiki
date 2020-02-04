@@ -16,6 +16,10 @@
 * [Log Search][linux-log-search]
 * [Custom Command][linux-custom-command]
 
+**Kafka**
+* [Delete Topic][kafka-delete-topic]
+* [Web UI][kafka-webui]
+
 **Others**
 * [Oracle][oracle]
 * [Norwegian][norwegian]
@@ -39,5 +43,8 @@
 [linux]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Linux-File-Commands
 [linux-custom-command]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Linux-Custom-Command
 [linux-log-search]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Linux-Log-Search
+
+[kafka-delete-topic]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Kafka-Docker-Delete-Topic 
+[kafka-webui]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Kafka-WebUI-Setup
 
 [kerbros]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Kerbros
