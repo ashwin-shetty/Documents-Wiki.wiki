@@ -24,7 +24,7 @@
 * [Oracle][oracle]
 * [Norwegian][norwegian]
 * [C# Commands][c#]
-* [Kerbros][kerbros]
+* [Kerberos][kerberos]
 
 
 [home]: https://github.com/ashwin-shetty/Documents-Wiki/wiki
@@ -47,4 +47,4 @@
 [kafka-delete-topic]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Kafka-Docker-Delete-Topic 
 [kafka-webui]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Kafka-WebUI-Setup
 
-[kerbros]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Kerbros
+[kerberos]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Kerberos
