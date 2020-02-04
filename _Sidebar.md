@@ -12,7 +12,8 @@
 * [Java Tools][java-tools]
 
 **Linux**
-* [Linux][linux]
+* [Basic Command][linux]
+* [Log Search][linux-log-search]
 * [Custom Command][linux-custom-command]
 
 **Others**
@@ -36,3 +37,4 @@
 
 [linux]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Linux-File-Commands
 [linux-custom-command]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Linux-Custom-Command
+[linux-log-search]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Linux-Log-Search
