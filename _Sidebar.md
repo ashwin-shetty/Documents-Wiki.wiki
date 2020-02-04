@@ -20,6 +20,7 @@
 * [Oracle][oracle]
 * [Norwegian][norwegian]
 * [C# Commands][c#]
+* [Kerbros][kerbros]
 
 
 [home]: https://github.com/ashwin-shetty/Documents-Wiki/wiki
@@ -38,3 +39,5 @@
 [linux]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Linux-File-Commands
 [linux-custom-command]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Linux-Custom-Command
 [linux-log-search]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Linux-Log-Search
+
+[kerbros]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Kerbros
