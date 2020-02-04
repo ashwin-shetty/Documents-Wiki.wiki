@@ -13,6 +13,7 @@
 
 **Linux**
 * [Linux][linux]
+* [Custom Command][linux-custom-command]
 
 **Others**
 * [Oracle][oracle]
@@ -34,3 +35,4 @@
 [oracle]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Oracle-SQL
 
 [linux]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Linux-File-Commands
+[linux-custom-command]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Linux-Custom-Command
