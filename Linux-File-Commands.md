@@ -56,7 +56,7 @@ tty
 ```
 #### 8. passing argument for ls : 
 ``` 
-ls *l $(tty) . tty is the argument. 
+ls -l $(tty) . tty is the argument. 
 ```
 
 #### 9. Update operating system
