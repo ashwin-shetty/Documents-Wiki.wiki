@@ -1,27 +1,37 @@
-#### How Kerberos works
-1. Kerberos is  the native authentication protocol in Windows Active Directory. 
-2. There are three parts in the process
-	a. Client : Computer from which user tries to use a application
-	b. Key distribution Center (KDC - Domain Controller) : In a active directory network it is active directory domain controller
-	c. File Server or Application : Server which needs to be accessed.
+### Introduction
+Kerberos is  the native authentication protocol in Windows Active Directory.
+ 
+There are three parts in the process
 
-3. In Kerberos there is no communication between resource and KDC. Client takes on the burden of authentication.
+1. Client : Computer from which user tries to use a application
+2. Key distribution Center (KDC - Domain Controller) : In a active directory network it is active directory domain controller
+3.  File Server or Application : Server (like Tomcat) which needs to be accessed.
+
+### How Kerberos works	
+#### 1. Client Logins to System
+1. The client tries to log in to the system (computer). The client constructs the authenticator (a special package) with date and time (Package is good only for a certain amount so attacker cant capture, replayed and misuse the package). The portion of the package is unencrypted like username so KDC knows who is trying to access the server. User encrypts the package using his password as an encryption key or shared secret (but doesn't transmit password) and sent to KDC.
+
+2.  KDC checks the text containing the username and searches its database. If user is available then gets his password and decrypts the partially encrypted package. if this process is successful then KDC creates TGT(Ticket Granting Ticket) and sends it back to the client.
+
+     TGT is a package containing user information that is encrypted by KDC using its private key (Not user's password).TGT is usually working for 8 hours by default and then gets destroyed and then renewed if it needs to be used for a longer time then it re-validates itself but it doesn't do always.
+
+3. Client stores TGT in a special area of memory called Kerberos Tray. 
+The aforementioned memory cant be swapped to disk so information is lost when the computer crashes.  
+
+#### 2. Client Communicates to Application Server 
+1. Client tries communicate with application server it doesn't respond as the client doesn't have service ticket(ST).
+
+2. Client sends TGT to KDC server asking for a service ticket for the application server. 	
+
+3. KDC decrypts the TGT and validates the information then generates a Service ticket (ST) and encrypts it with application server password and sends to client.
 	
-4. When client tries to login to system. Client constucts the authenticator a special package with date and time. Package is good only for certain amount so attacker cant capture, replayed and misuse the package. The portion of the package is unencrypted like username so KDC knows who is trying to access the server. User encrypts the package using his password as encryption key or shared secret (but doesn't transmit password) and sent to KDC.
+4. Client stores the Service Ticket(ST) in kerberos tray and communicates with Application server using ST.
 
-5. KDC checks the text about what user claims to be by looks at its database and check what is the password and then decrypt the authenticator. If it can decrypt with the password then KDC knows the user.
-	Then KDC creates TGT (Ticket granting ticket). TGT contains user information and then KDC uses it's own key and encrypts the portion of the TGT and sends back to client.
+5. Application server decrypts the service ticket(ST) using it's password. The ticket will have information like user name and group information of the user and then authenticates the user for that session.
+Application server doesn't store ST of the clients so in every new connection client needs to send ST.
 
-6. Client stores the ticket in a special area of memory called "Kerberos Tray". It is a memory which cant be swapped to disk which always stays in memory.If computer crashes this information is not stored anywhere. Now client tries to talk to application server but it doesn't respond as the client doesn't have ticket. So Client sends TGT to KDC server asking for a ticket. 	
-
-7. Now KDC decrypts the TGT with it's key checks the information . TGT is usually works for 8 hours by default and then gets destroyed and then renewed if it needs to be used for longer time then it re-validates itself. but it doesn't do always. . 
-	Now KDC generates a Service ticket (ST) and encrypts it with application server password and sends to client
-	
-8. Client stores the password in kerberos tray. Now when client needs to talk to application server then it sends the service ticket(ST) to application server. 	
-
-9. Application server then tries to decrypt the service ticket(ST) using it's password. if it is able to do so then it knows the service ticket has been created by KDC. The ticket will have information like user name and groups it is member of. Every time when client needs to talk to application server it has send the ticket. As it doesn't store the ticket.
-
-10. There is command line utility called Kerbtray. that let the user to check the kerberos tray in the computer. here you can see all ticket user has gathered
+#### 3. Debugging
+1. There is command line utility called Kerbtray. that let the user to check the kerberos tray in the computer. It has list of tickets generated for the user.
 
 
 | Description | Link |
@@ -33,3 +43,4 @@
 ||https://docs.centrify.com/Content/inst-depl/CoreOSServicesCentOSKerberos.htm|
 |SSO with Kerberos|https://medium.com/@rakia/sso-with-spnego-and-kerberos-8794f8ad5162|
 ||https://www.itprotoday.com/active-directory/kerberos-active-directory|
+|Key Tab|https://social.technet.microsoft.com/wiki/contents/articles/36470.active-directory-using-kerberos-keytabs-to-integrate-non-windows-systems.aspx |
