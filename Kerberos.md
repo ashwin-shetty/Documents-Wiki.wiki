@@ -44,3 +44,5 @@ Application server doesn't store ST of the clients so in every new connection cl
 |SSO with Kerberos|https://medium.com/@rakia/sso-with-spnego-and-kerberos-8794f8ad5162|
 ||https://www.itprotoday.com/active-directory/kerberos-active-directory|
 |Key Tab|https://social.technet.microsoft.com/wiki/contents/articles/36470.active-directory-using-kerberos-keytabs-to-integrate-non-windows-systems.aspx |
+|Tomcat AD| https://tomcat.apache.org/tomcat-7.0-doc/windows-auth-howto.html|
+||https://stackoverflow.com/questions/49412365/tomcat-8-spnego-single-sign-on-not-working|
