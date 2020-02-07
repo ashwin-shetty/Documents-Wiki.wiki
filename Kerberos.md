@@ -46,3 +46,4 @@ Application server doesn't store ST of the clients so in every new connection cl
 |Key Tab|https://social.technet.microsoft.com/wiki/contents/articles/36470.active-directory-using-kerberos-keytabs-to-integrate-non-windows-systems.aspx |
 |Tomcat AD| https://tomcat.apache.org/tomcat-7.0-doc/windows-auth-howto.html|
 ||https://stackoverflow.com/questions/49412365/tomcat-8-spnego-single-sign-on-not-working|
+|Client Browser Configuration|https://www.netiq.com/documentation/cloudaccess-2-2/install_config/data/end_user_kerberos.html |
