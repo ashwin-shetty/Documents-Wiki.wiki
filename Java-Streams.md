@@ -36,6 +36,24 @@ is an intermediate operation of the stream interface that return list of value
   //Result : [0, 0, 0, 0, 1, 1, 1, 1, 1, 0, 1]
 ```
 
+**Method Reference**
+```java
+// Method deletes all all the map values whose id's are present in set
+public void deleteMap(Map<Integer, String> mainMap, Set<Integer> deleteSet) { ;
+  // Java 6 style
+  for(Integer id : deleteSet) {
+    mainMap.remove(id);
+  }
+  
+  // Stream Remove Values
+  deleteSet.forEach(id -> mainMap.remove(id));
+
+  // Stream with Method Reference
+  deleteSet.forEach(mainMap::remove);
+  
+}
+```
+
 **Others** 
 ```java
 public class Main {
