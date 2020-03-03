@@ -25,6 +25,7 @@
 * [Norwegian][norwegian]
 * [C# Commands][c#]
 * [Kerberos][kerberos]
+* [Tomcat][tomcat]
 
 
 [home]: https://github.com/ashwin-shetty/Documents-Wiki/wiki
@@ -48,3 +49,4 @@
 [kafka-webui]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Kafka-WebUI-Setup
 
 [kerberos]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Kerberos
+[tomcat]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Tomcat
