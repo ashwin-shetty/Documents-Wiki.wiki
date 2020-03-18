@@ -14,8 +14,9 @@ cd $(find -name "kafka-topics.sh" | sed 's|/[^/]*$||')
 ```sh
 kafka-topics.sh --list --zookeeper localhost:2181
 ```
-Note : if localhost:2181 doesn't work then use zookeeper server IP
+
 4. **Delete the topic**
 ```sh	 
 kafka-topics.sh --zookeeper localhost:2181 --delete --topic <topic_name>
 ```
+Note : if localhost:2181 doesn't work then use zookeeper server IP
