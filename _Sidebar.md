@@ -15,6 +15,7 @@
 * [Basic Command][linux]
 * [Log Search][linux-log-search]
 * [Custom Command][linux-custom-command]
+* [Centos Command][centos-command]
 
 **Kafka**
 * [Delete Topic][kafka-delete-topic]
@@ -44,6 +45,7 @@
 [linux]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Linux-File-Commands
 [linux-custom-command]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Linux-Custom-Command
 [linux-log-search]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Linux-Log-Search
+[centos-command]:https://github.com/ashwin-shetty/Documents-Wiki/wiki/Centos-Network-Command
 
 [kafka-delete-topic]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Kafka-Docker-Delete-Topic 
 [kafka-webui]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Kafka-WebUI-Setup
