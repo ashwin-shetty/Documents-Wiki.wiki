@@ -2,6 +2,8 @@
 * [1. Create New User](#create-new-user)
 * [2. Setup Java & WGET](#setup-java-8--wget)
 * [3. Tomcat Server](#tomcat-server)
+* [4. DNS & Host Name Change](#tomcat-server)
+* [5. Add Machine to Active Directory](#add-machine-to-active-directory)
 
 ### Create New User
 System IP : 11.0.16.51,
@@ -112,6 +114,7 @@ ExecStop=/opt/tomcat/latest/bin/shutdown.sh
 [Install]
 WantedBy=multi-user.target
 ```
+Shell Script commands
 ```sh 
 # copy file to 'etc/systemd/system'
  cp /home/ashu/tomcat.service /etc/systemd/system/tomcat.service
@@ -138,9 +141,62 @@ By Default centOs firewall is enabled. if so we need white list the port
 # reload firewall config
  sudo firewall-cmd --reload
 ```
-#### 7. Testing
+#### 8. Testing
 ```sh
 # Type server IP and port in browser to access tomcat server home page 
  http://11.0.16.51:8080 #my IP
  http://[CENTOS_SERVER_IP]:8080
+```
+### DNS & Host Name Change
+Add DNS and hostname to Machine
+#### 1. Open nmtui
+```sh
+# nmtui command triggers GUI to change network related configuration
+sudo nmtui 
+```
+#### 2. Edit Connection 
+```sh
+ Select 'Edit a Connection' in GUI and change the dns IP to same IP as of Active Directory
+```
+#### 3. Change host name
+```sh 
+ Select 'Set system hostname'
+# here 'linux-ashu' is the hostname of my system 'example.local' is my windows active directory server name
+linux-ashu.example.local
+```
+#### 4. Restart the hostnamed
+```sh 
+sudo systemctl restart systemd-hostnamed
+```
+5. Verify the change 
+```sh 
+hostname
+```
+### Add Machine to Active Directory
+#### 1. Install modules
+```sh 
+yum install realmd sssd oddjob oddjob-mkhomedir samba-common-tools ntp ntpdate
+```
+#### 2. Join to Domain
+```sh 
+# 'example.local' is my windows active directory
+# user1 is the Active Directory user name 
+# We need to enter user1 credentials
+realm join --user=user1 example.local
+```
+#### 3. Test AD Connectivity 
+```sh 
+# List the connection details of Active Directory
+ realm list
+```
+
+#### 4.  Sync time with Active Directory 
+```sh 
+#'example.local' is my windows active directory name
+ntpdate example.local
+```
+#### 5. Test Time
+```sh 
+# Compare the time of machine with time of active directory
+date
 ```
