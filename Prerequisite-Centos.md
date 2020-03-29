@@ -55,7 +55,7 @@ Install java and wget
 #### 2. Create tomcat user
 Tomcat server needs to have its own user to execute the server  
 ```sh
-# Create a sub folder in 'opt' where all other software's are installed 
+# Create a sub folder in 'opt'. 'opt' is a folder where we install all third part software's 
   sudo mkdir /opt/tomcat
 # Create a group with name 'tomcat'
   sudo groupadd tomcat
