@@ -5,7 +5,7 @@
 
 **Kerberos**
 * [Theory][kerberos]
-* [Prerequisite Centos][kerberos]
+* [Prerequisite Centos][prerequisite-centos]
 
 **Java**
 * [Java Streams][java-streams]
@@ -55,4 +55,5 @@
 [kafka-webui]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Kafka-WebUI-Setup
 
 [kerberos]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Kerberos
+[prerequisite-centos]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Prerequisite-Centos
 [tomcat]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Tomcat
