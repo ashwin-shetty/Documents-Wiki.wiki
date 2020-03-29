@@ -3,6 +3,10 @@
 * [Docker][docker]
 * [Pivotal CF][pivotal]
 
+**Kerberos**
+* [Theory][kerberos]
+* [Prerequisite Centos][kerberos]
+
 **Java**
 * [Java Streams][java-streams]
 * [Java Generics][java-generics]
@@ -25,7 +29,7 @@
 * [Oracle][oracle]
 * [Norwegian][norwegian]
 * [C# Commands][c#]
-* [Kerberos][kerberos]
+
 * [Tomcat][tomcat]
 
 
