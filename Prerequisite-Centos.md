@@ -197,6 +197,6 @@ ntpdate example.local
 ```
 #### 5. Test Time
 ```sh 
-# Compare the time of machine with time of active directory
+# Display the local time compare with time of active directory
 date
 ```
