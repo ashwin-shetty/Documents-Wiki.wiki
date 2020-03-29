@@ -2,7 +2,7 @@
 * [1. Create New User](#create-new-user)
 * [2. Setup Java & WGET](#setup-java-8--wget)
 * [3. Tomcat Server](#tomcat-server)
-* [4. DNS & Host Name Change](#tomcat-server)
+* [4. DNS & Host Name Change](#dns--host-name-change)
 * [5. Add Machine to Active Directory](#add-machine-to-active-directory)
 
 ### Create New User
