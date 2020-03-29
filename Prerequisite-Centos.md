@@ -1,6 +1,7 @@
 ### Content
 * [1. Create New User](#create-new-user)
 * [2. Setup Java & WGET](#setup-java-8--wget)
+* [3. Tomcat Server](#tomcat-server)
 
 ### Create New User
 System IP : 11.0.16.51,
@@ -46,4 +47,100 @@ java -version
 #### 2. Install WGET
 ```sh
  sudo yum install wget
+```
+### Tomcat Server
+#### 1. Prerequisite 
+Install java and wget
+
+#### 2. Create tomcat user
+Tomcat server needs to have its own user to execute the server  
+```sh
+# Create a sub folder in 'opt' where all other software's are installed 
+  sudo mkdir /opt/tomcat
+# Create a group with name 'tomcat'
+  sudo groupadd tomcat
+# Create a user with name 'tomcat' with no login 
+  sudo useradd -s /bin/nologin -g tomcat -d /opt/tomcat tomcat
+```
+ 
+#### 3. Download tomcat and folder creation 
+```sh
+# Download tomcat from server. Check for the link from browser
+ wget https://apache.uib.no/tomcat/tomcat-9/v9.0.33/bin/apache-tomcat-9.0.33.tar.gz 
+# Unzip the content to '/opt/tomcat' folder 
+ sudo tar xf apache-tomcat-9*.tar.gz -C /opt/tomcat
+```
+
+#### 4. Create a soft link 
+```sh
+# Optional step it helps when we have to upgrade tomcat version 
+ sudo ln -s /opt/tomcat/apache-tomcat-9.0.33 /opt/tomcat/latest
+```
+ 
+#### 5. Change the ownership of folders to tomcat and give execute permission to scripts in bin folder 
+```sh 
+# Change tomcat folder owner to 'tomcat' user
+ sudo chown -RH tomcat: /opt/tomcat/latest
+# Give executable permission to shell scripts inside bin folder 
+ sudo sh -c 'chmod +x /opt/tomcat/latest/bin/*.sh'
+```
+ 
+#### 6. Setting up tomcat.service 
+Create a tomcat.service file and make sure JAVA_HOME has a correct path
+```service
+[Unit]
+Description=Tomcat 9 servlet container
+After=network.target
+
+[Service]
+Type=forking
+
+User=tomcat
+Group=tomcat
+
+Environment="JAVA_HOME=/usr/lib/jvm/jre"
+Environment="JAVA_OPTS=-Djava.security.egd=file:///dev/urandom -Djava.awt.headless=true"
+
+Environment="CATALINA_BASE=/opt/tomcat/latest"
+Environment="CATALINA_HOME=/opt/tomcat/latest"
+Environment="CATALINA_PID=/opt/tomcat/latest/temp/tomcat.pid"
+Environment="CATALINA_OPTS=-Xms512M -Xmx1024M -server -XX:+UseParallelGC"
+
+ExecStart=/opt/tomcat/latest/bin/startup.sh
+ExecStop=/opt/tomcat/latest/bin/shutdown.sh
+
+[Install]
+WantedBy=multi-user.target
+```
+```sh 
+# copy file to 'etc/systemd/system'
+ cp /home/ashu/tomcat.service /etc/systemd/system/tomcat.service
+# give permission to the file
+ chmod -R 777 /etc/systemd/system/tomcat.service
+# reload configuration
+sudo systemctl daemon-reload
+``` 
+```sh 
+# Test commands
+# start tomcat
+ sudo systemctl start tomcat
+# status of tomcat
+ sudo systemctl status tomcat
+# stop tomcat
+ sudo systemctl stop tomcat
+ ```
+#### 7. Enable Firewall
+By Default centOs firewall is enabled. if so we need white list the port 
+```sh 
+# start tomcat
+# white list port 8080 for tomcat
+ sudo firewall-cmd --zone=public --permanent --add-port=8080/tcp
+# reload firewall config
+ sudo firewall-cmd --reload
+```
+#### 7. Testing
+```sh
+# Type server IP and port in browser to access tomcat server home page 
+ http://11.0.16.51:8080 #my IP
+ http://[CENTOS_SERVER_IP]:8080
 ```
