@@ -4,6 +4,7 @@
 * [3. Tomcat Server](#tomcat-server)
 * [4. DNS & Host Name Change](#dns--host-name-change)
 * [5. Add Machine to Active Directory](#add-machine-to-active-directory)
+* [6. Docker Issues](#docker-issues)
 
 ### Create New User
 System IP : 11.0.16.51,
@@ -199,4 +200,16 @@ ntpdate example.local
 ```sh 
 # Display the local time compare with time of active directory
 date
+```
+### Docker Issues
+```sh 
+# When new user is created user needs to be added to docker user group
+# Check if group is already exist. if not then docker has not been installed
+$ sudo groupadd docker
+# Add the logged in user to docker group
+$ sudo usermod -aG docker $USER
+# newgrp command configures the group membership with which a user wil log in
+$ newgrp docker
+# test if added group works
+$ docker ps
 ```
