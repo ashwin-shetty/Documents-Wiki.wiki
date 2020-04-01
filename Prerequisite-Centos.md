@@ -213,3 +213,10 @@ $ newgrp docker
 # test if added group works
 $ docker ps
 ```
+```sh 
+Get inside Docker container 
+docker exec -it <container_name> bash
+
+#Check images
+docker images
+```
