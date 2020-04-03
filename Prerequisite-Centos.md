@@ -5,6 +5,8 @@
 * [4. DNS & Host Name Change](#dns--host-name-change)
 * [5. Add Machine to Active Directory](#add-machine-to-active-directory)
 * [6. Docker Issues](#docker-issues)
+* [7. Kerberos Command](#kerberos-command)
+
 
 ### Create New User
 System IP : 11.0.16.51,
@@ -202,6 +204,7 @@ ntpdate example.local
 date
 ```
 ### Docker Issues
+#### 1. Adding existing user to docker user group 
 ```sh 
 # When new user is created user needs to be added to docker user group
 # Check if group is already exist. if not then docker has not been installed
@@ -213,10 +216,36 @@ $ newgrp docker
 # test if added group works
 $ docker ps
 ```
+
+#### 2. Getting Inside Docker Container 
 ```sh 
-Get inside Docker container 
 docker exec -it <container_name> bash
 
 #Check images
 docker images
+```
+### Kerberos Command
+#### 1. Kerberos Initialise
+```sh
+kinit -kt /usr/local/tomcat/conf/tomcat.keytab HTTP/myapp.example.local@EXAMPLE.LOCAL
+```
+#### 2. Kerberos Info about Tickets
+```sh
+ klist 
+# OUTPUT
+# Ticket cache: FILE:/tmp/krb5cc_0
+# Default principal: HTTP/myapp.example.local@EXAMPLE.LOCAL
+
+# Valid starting     Expires            Service principal
+# 04/03/20 14:38:23  04/04/20 00:38:23  krbtgt/EXAMPLE.LOCAL@EXAMPLE.LOCAL
+#         renew until 04/04/20 14:38:23
+```
+#### 3. Kerberos Check Encryption Used
+```sh
+ klist -kte
+# OUTPUT
+# Keytab name: FILE:/usr/local/tomcat/conf/tomcat.keytab
+# KVNO Timestamp         Principal
+# ---- ----------------- --------------------------------------------------------
+#   0 01/01/70 00:00:00 HTTP/myapp.example.local@EXAMPLE.LOCAL (aes256-cts-hmac-sha1-96)
 ```
