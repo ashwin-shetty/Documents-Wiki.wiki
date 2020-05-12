@@ -249,3 +249,17 @@ kinit -kt /usr/local/tomcat/conf/tomcat.keytab HTTP/myapp.example.local@EXAMPLE.
 # ---- ----------------- --------------------------------------------------------
 #   0 01/01/70 00:00:00 HTTP/myapp.example.local@EXAMPLE.LOCAL (aes256-cts-hmac-sha1-96)
 ```
+
+#### 4. Kerberos Check Principal name in keytab
+```sh
+[ashwin@linux-ashu conf]$ ktutil
+ktutil:  read_kt tomcat.keytab
+ktutil:  list
+slot KVNO Principal
+---- ---- ---------------------------------------------------------------------
+   1    0 HTTP/myapp.example.local@EXAMPLE.LOCAL
+   2    0 HTTP/myapp.example.local@EXAMPLE.LOCAL
+   3    0 HTTP/myapp.example.local@EXAMPLE.LOCAL
+   4    0 HTTP/myapp.example.local@EXAMPLE.LOCAL
+   5    0 HTTP/myapp.example.local@EXAMPLE.LOCAL
+```
