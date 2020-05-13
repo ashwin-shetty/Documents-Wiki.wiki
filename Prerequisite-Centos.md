@@ -224,6 +224,18 @@ docker exec -it <container_name> bash
 #Check images
 docker images
 ```
+
+#### 3. Copy Image from one machine to another 
+```sh 
+ --- Copy image from one machine to another 
+ --- Docker save image to tar
+ docker save -o image/ad-images.tar ad:0.1
+ 
+ --- Copy tar file to another machine and execute 
+ docker load -i ad-images.tar
+```
+
+
 ### Kerberos Command
 #### 1. Kerberos Initialise
 ```sh
@@ -262,4 +274,8 @@ slot KVNO Principal
    3    0 HTTP/myapp.example.local@EXAMPLE.LOCAL
    4    0 HTTP/myapp.example.local@EXAMPLE.LOCAL
    5    0 HTTP/myapp.example.local@EXAMPLE.LOCAL
+```
+#### 4. Kerberos Check port is Open via Bash
+```sh
+timeout 1 bash -c '</dev/tcp/example.local/389 && echo Port is open || echo Port is closed' || echo Connection timeout
 ```
