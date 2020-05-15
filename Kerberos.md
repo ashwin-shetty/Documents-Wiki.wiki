@@ -37,6 +37,7 @@ Application server doesn't store ST of the clients so in every new connection cl
 | Description | Link |
 | --- | --- |
 |Basics| https://dzone.com/articles/do-not-publish-configuring-tomcat-single-sign-on-w|
+|Setup|http://www.ostering.com/blog/2015/11/20/configuring-tomcat-single-sign-on-with-spnego-kerberos--ldap/|
 | Adding Centos to AD | https://www.linuxtechi.com/integrate-rhel7-centos7-windows-active-directory/ |
 ||https://www.thegeekstuff.com/2014/05/install-kerberos-server/|
 |Kerberos and Docker|https://www.twistlock.com/2017/08/07/kerberos-work-docker|
