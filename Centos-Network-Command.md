@@ -5,13 +5,17 @@
  sudo su
 ```
 
-#### 1. Get IP Address : 
+#### 2. Get IP Address : 
 ```sh 
  hostname -I 
 ```
 
-#### 2. Restart Server : 
+#### 3. Restart Server : 
 ```sh 
 systemctl reboot
 ```
 
+#### 4. Get Timezone : 
+```sh 
+ls -l /etc/localtime
+```
