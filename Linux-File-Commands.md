@@ -4,6 +4,8 @@
 #### 1. Check Linux Version : 
 ```sh 
 cat /etc/system-release 
+
+cat /etc/os-release
 ```
 #### 2. Word count : 
 ```sh  
