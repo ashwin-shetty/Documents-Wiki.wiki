@@ -220,7 +220,7 @@ $ docker ps
 #### 2. Getting Inside Docker Container 
 ```sh 
 docker exec -it <container_name> bash
-
+docker exec -it <container_name> /bin/sh
 #Check images
 docker images
 ```
