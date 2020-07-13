@@ -76,11 +76,11 @@ Build Cache         0                   0                   0B                  
 ```sh
 docker ps --format "table {{.Names}}\t {{.Size}}\t {{.Status}}\t {{.Image}}\t"
 #Sample Result
-NAMES                                  SIZE                      STATUS              IMAGE
-app1                                   96kB (virtual 439MB)      Up 4 hours          tomcat7
-app2                                   207MB (virtual 955MB)     Up 5 hours          tomcat8
-app3                                   10.6MB (virtual 126MB)    Up 2 days           nginx
-app4                                   39.1kB (virtual 115MB)    Up 3 weeks          nginx
+NAMES   SIZE                      STATUS              IMAGE
+app1    96kB (virtual 439MB)      Up 4 hours          tomcat7
+app2    207MB (virtual 955MB)     Up 5 hours          tomcat8
+app3    10.6MB (virtual 126MB)    Up 2 days           nginx
+app4    39.1kB (virtual 115MB)    Up 3 weeks          nginx
 ```
 
 
