@@ -60,6 +60,30 @@
     docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' tender_joliot
  ###### Note : tender_joliot is the Container Name, We can also use container id.
 
+
+ #### 2. Check Container Size
+```sh 
+docker system df
+#Sample Result
+TYPE                TOTAL               ACTIVE              SIZE                RECLAIMABLE
+Images              84                  20                  12.2GB              7.159GB (58%)
+Containers          33                  31                  22GB                0B (0%)
+Local Volumes       5                   5                   4.701GB             0B (0%)
+Build Cache         0                   0                   0B                  0B
+```
+
+ #### 3. Custom Table
+```sh
+docker ps --format "table {{.Names}}\t {{.Size}}\t {{.Status}}\t {{.Image}}\t"
+#Sample Result
+NAMES                                  SIZE                      STATUS              IMAGE
+app1                                   96kB (virtual 439MB)      Up 4 hours          tomcat7
+app2                                   207MB (virtual 955MB)     Up 5 hours          tomcat8
+app3                                   10.6MB (virtual 126MB)    Up 2 days           nginx
+app4                                   39.1kB (virtual 115MB)    Up 3 weeks          nginx
+```
+
+
 ### SpringBoot HelloWorld
  #### 1. Clone GIT SpringBoot Repository Project in Eclipse or IntelliJ IDE
      git clone https://github.com/spring-guides/gs-spring-boot-docker.git
