@@ -5,13 +5,13 @@
 * [4. Push an existing Git repository](#push-an-existing-git-repository)
 
 #### Git global setup
-```sh
+```ssh
 git config --global user.name "ashwin shetty"
 git config --global user.email "ashwin.shetty@hotmail.com"
 ```
 
 #### Create a new repository
-```sh
+```ssh
 git clone https://github.com/ashwin-shetty/***.git
 cd my-first-project
 touch README.md
@@ -21,7 +21,7 @@ git push -u origin master
 ```
 
 #### Push an existing folder
-```sh
+```ssh
 cd existing_folder
 git init
 git remote add origin https://github.com/ashwin-shetty/***.git
@@ -31,7 +31,7 @@ git push -u origin master
 ```
 
 #### Push an existing Git repository
-```sh
+```ssh
 cd existing_repo
 git remote rename origin old-origin
 git remote add origin https://github.com/ashwin-shetty/***.git
