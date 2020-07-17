@@ -1,0 +1,40 @@
+#### Content
+* [1. Git global setup](#git-global-setup)
+* [2. Create a new repository](#create-a-new-repository)
+* [3. Push an existing folder](#push-an-existing-folder)
+* [4. Push an existing Git repository](#push-an-existing-git-repository)
+
+#### Git global setup
+```sh
+git config --global user.name "ashwin shetty"
+git config --global user.email "ashwin.shetty@hotmail.com"
+```
+
+#### Create a new repository
+```sh
+git clone https://github.com/ashwin-shetty/***.git
+cd my-first-project
+touch README.md
+git add README.md
+git commit -m "add README"
+git push -u origin master
+```
+
+#### Push an existing folder
+```sh
+cd existing_folder
+git init
+git remote add origin https://github.com/ashwin-shetty/***.git
+git add .
+git commit -m "Initial commit"
+git push -u origin master
+```
+
+#### Push an existing Git repository
+```sh
+cd existing_repo
+git remote rename origin old-origin
+git remote add origin https://github.com/ashwin-shetty/***.git
+git push -u origin --all
+git push -u origin --tags
+```
