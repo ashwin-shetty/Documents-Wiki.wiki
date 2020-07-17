@@ -4,7 +4,7 @@ Tail is a command which prints the last few number of lines
  # By Default tails last 10 lines 
     tail /logs/application.out
 
- # -f option “which stands for follow”. It will start printing extra lines on to console added to the file after it is opened.
+ # -f (follow) Prints extra lines on to console added to the file after it is opened.
     tail -f  /logs/application.out | tee filtered_output.txt
 
  #  Copy result to another file
