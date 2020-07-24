@@ -8,6 +8,8 @@
 ```ssh
 git config --global user.name "ashwin shetty"
 git config --global user.email "ashwin.shetty@hotmail.com"
+# Test
+git config --list
 ```
 
 #### Create a new repository
