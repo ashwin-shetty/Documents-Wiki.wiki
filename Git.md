@@ -40,3 +40,14 @@ git remote add origin https://github.com/ashwin-shetty/***.git
 git push -u origin --all
 git push -u origin --tags
 ```
+
+#### Git Add multiple file 
+```ssh
+git add index.txt index2.txt index3.txt
+```
+
+#### Git Reset single file
+```ssh
+git checkout HEAD -- index.txt
+```
+
