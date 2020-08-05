@@ -1,11 +1,13 @@
-#### Content
+### Content
+#### Setup
 * [1. Global setup](#git-global-setup)
 * [2. Create a new repository](#create-a-new-repository)
 * [3. Push an existing folder](#push-an-existing-folder)
 * [4. Push an existing repository](#push-an-existing-git-repository)
-* [5. Add multiple file](#add-multiple-file)
-* [6. Reset Single file](#reset-single-file)
-* [7. Change commit message](#change-commit-message)
+#### Commands
+* [1. Add multiple file](#add-multiple-file)
+* [2. Reset Single file](#reset-single-file)
+* [3. Change commit message](#change-commit-message)
 
 #### Git global setup
 ```ssh
