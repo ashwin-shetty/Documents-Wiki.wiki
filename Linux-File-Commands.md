@@ -1,5 +1,14 @@
 
 ****Linux Basic Commands****
+### Content
+* [1. Basics ](#Basics)
+* [2. Update & Install](#2-update--install)
+* [3. Folder & file List](#3-folder--file-list)
+* [4. Date & Calendar](#4-date--calendar)
+* [5. Word count](#5-word-count-)
+* [6. To use Phython](#6-to-use-phython)
+* [7. Short Cut for SSH](#7-short-cut-for-ssh)
+
 
 ####  Basics 
 ```sh 
@@ -66,12 +75,12 @@ Output :  1  5 38 /etc/system-release
 (1 is number of lines(-l), 5 is number of words(-w) and 38 is number of characts(-c))
 ``` 
 
-#### 6. To use Phython in shell for scripts and calculator  
+#### 6. To use Phython
 ```sh 
 python   
  To exit python shell use exit() or ctrl+ D
 ``` 
-#### 6. Short Cut for SSH
+#### 7. Short Cut for SSH
 ```sh 
  vi ~/.ssh/config
 -- 
