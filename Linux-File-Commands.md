@@ -71,7 +71,15 @@ Output :  1  5 38 /etc/system-release
 python   
  To exit python shell use exit() or ctrl+ D
 ``` 
-
+#### 6. Short Cut for SSH
+```sh 
+ vi ~/.ssh/config
+-- 
+  Host local-centos-1
+       Hostname 192.168.1.2
+       User dev
+--
+``` 
 
 
 
