@@ -8,6 +8,7 @@
 * [5. Word count](#5-word-count-)
 * [6. To use Phython](#6-to-use-phython)
 * [7. Short Cut for SSH](#7-short-cut-for-ssh)
+* [8. Check File Size](#8-check-file-list-size)
 
 
 ####  Basics 
@@ -90,6 +91,12 @@ python
 --
 ``` 
 
+#### 8. Check File List Size
+```sh 
+[root@linux-ashu ~]# du -sh /home/* | sort -h
+0       /home/dev
+5.9G    /home/ashwin
+``` 
 
 
 
