@@ -72,6 +72,12 @@ Local Volumes       5                   5                   4.701GB             
 Build Cache         0                   0                   0B                  0B
 ```
 
+### 3. Reclaim Space
+
+```sh
+docker system prune -a
+```
+
  #### 3. Custom Table
 ```sh
 docker ps --format "table {{.Names}}\t {{.Size}}\t {{.Status}}\t {{.Image}}\t"
