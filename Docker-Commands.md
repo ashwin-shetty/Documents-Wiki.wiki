@@ -76,6 +76,7 @@ Build Cache         0                   0                   0B                  
 
 ```sh
 docker system prune -a
+docker image prune -a
 ```
 
  #### 3. Custom Table
