@@ -19,3 +19,9 @@ systemctl reboot
 ```sh 
 ls -l /etc/localtime
 ```
+
+#### 5. Get Mac Addres : 
+```sh 
+ip a | grep fe60
+# grep if you have some idea of mac address
+```
