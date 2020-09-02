@@ -7,6 +7,7 @@
     4. [Container Size](#4-check-container-size)
     5. [Reclaim Space](#5-reclaim-space)
     6. [Custom Table](#6-custom-table)
+    7. [Run Container](#7-run-container)
 3. [Docker Tomcat](#docker-tomcat)
 4. [Spring Boot](#springBoot-helloWorld)
 5. [Docker Compose](#docker-compose-remove-unused-containers)
@@ -78,8 +79,7 @@ app3    10.6MB (virtual 126MB)    Up 2 days           nginx
 app4    39.1kB (virtual 115MB)    Up 3 weeks          nginx
 ```
 
-### Docker Tomcat
- #### 1. Run Tomcat Container
+ #### 7. Run Container
 ```sh 
    # 1.Single Container 
 	docker run -it --rm tomcat:8.0
