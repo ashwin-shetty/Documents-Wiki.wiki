@@ -1,11 +1,4 @@
 ### Content
-* [1. Install Docker](#docker-installation)
-* [2. Basic Commands](#basic-commands)
-* [3. Docker Tomcat](#docker-tomcat)
-* [*. Docker Commands](#docker-commands)
-* [*. Spring Boot](#springBoot-helloWorld)
-* [*. Docker Compose](#docker-compose-remove-unused-containers)
-
 1. [Install Docker](#docker-installation)
 2. [Basic Commands](#basic-commands)
     1. [Info about Containers](#1-info-about-containers--images)
