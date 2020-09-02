@@ -6,6 +6,17 @@
 * [*. Spring Boot](#springBoot-helloWorld)
 * [*. Docker Compose](#docker-compose-remove-unused-containers)
 
+1. [Install Docker](#docker-installation)
+2. [Basic Commands](#basic-commands)
+    1. [Info about Containers](#1-info-about-containers--images)
+    2. [Stop and Remove Container](#2-stop-and-remove-container)
+    3. [Get IP](#user-content-3-get-ip-of-the-container)
+    4. [Container Size](#4-check-container-size)
+    5. [Reclaim Space](#5-reclaim-space)
+    6. [Custom Table](#6-custom-table)
+3. [Docker Tomcat](#docker-tomcat)
+4. [Spring Boot](#springBoot-helloWorld)
+5. [Docker Compose](#docker-compose-remove-unused-containers)
 
 
 ### Docker Installation
@@ -40,6 +51,40 @@
    // dreamy_pike is a container name and can be replaced with id
 ```  
 
+ #### 3. Get IP of the Container 
+    docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' tender_joliot
+ ###### Note : tender_joliot is the Container Name, We can also use container id.
+
+
+ #### 4. Check Container Size
+```sh 
+docker system df
+#Sample Result
+TYPE                TOTAL               ACTIVE              SIZE                RECLAIMABLE
+Images              84                  20                  12.2GB              7.159GB (58%)
+Containers          33                  31                  22GB                0B (0%)
+Local Volumes       5                   5                   4.701GB             0B (0%)
+Build Cache         0                   0                   0B                  0B
+```
+
+ #### 5. Reclaim Space
+
+```sh
+docker system prune -a
+docker image prune -a
+```
+
+ #### 6. Custom Table
+```sh
+docker ps --format "table {{.Names}}\t {{.Size}}\t {{.Status}}\t {{.Image}}\t"
+#Sample Result
+NAMES   SIZE                      STATUS              IMAGE
+app1    96kB (virtual 439MB)      Up 4 hours          tomcat7
+app2    207MB (virtual 955MB)     Up 5 hours          tomcat8
+app3    10.6MB (virtual 126MB)    Up 2 days           nginx
+app4    39.1kB (virtual 115MB)    Up 3 weeks          nginx
+```
+
 ### Docker Tomcat
  #### 1. Run Tomcat Container
 ```sh 
@@ -52,43 +97,6 @@
         docker run -it --rm -p 8889:8080 --name qaTomcat tomcat:8.0
 ```
 ###### Note : devTomcat and qaTomcat are container name and first instance is mapped 8888 |and second one to 8889 port 
-
-
-### Docker Commands
-
- #### 1. Get IP of the Container 
-    docker inspect -f '{{range .NetworkSettings.Networks}}{{.IPAddress}}{{end}}' tender_joliot
- ###### Note : tender_joliot is the Container Name, We can also use container id.
-
-
- #### 2. Check Container Size
-```sh 
-docker system df
-#Sample Result
-TYPE                TOTAL               ACTIVE              SIZE                RECLAIMABLE
-Images              84                  20                  12.2GB              7.159GB (58%)
-Containers          33                  31                  22GB                0B (0%)
-Local Volumes       5                   5                   4.701GB             0B (0%)
-Build Cache         0                   0                   0B                  0B
-```
-
-### 3. Reclaim Space
-
-```sh
-docker system prune -a
-docker image prune -a
-```
-
- #### 3. Custom Table
-```sh
-docker ps --format "table {{.Names}}\t {{.Size}}\t {{.Status}}\t {{.Image}}\t"
-#Sample Result
-NAMES   SIZE                      STATUS              IMAGE
-app1    96kB (virtual 439MB)      Up 4 hours          tomcat7
-app2    207MB (virtual 955MB)     Up 5 hours          tomcat8
-app3    10.6MB (virtual 126MB)    Up 2 days           nginx
-app4    39.1kB (virtual 115MB)    Up 3 weeks          nginx
-```
 
 
 ### SpringBoot HelloWorld
