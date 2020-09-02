@@ -2,15 +2,13 @@
 1. [Install Docker](#docker-installation)
 2. [Basic Commands](#basic-commands)
     1. [Info about Containers](#1-info-about-containers--images)
-    2. [Stop and Remove Container](#2-stop-and-remove-container)
+    2. [Run, Stop and Remove Container](#2-run-stop-and-remove-container)
     3. [Get IP](#user-content-3-get-ip-of-the-container)
     4. [Container Size](#4-check-container-size)
     5. [Reclaim Space](#5-reclaim-space)
     6. [Custom Table](#6-custom-table)
-    7. [Run Container](#7-run-container)
-3. [Docker Tomcat](#docker-tomcat)
-4. [Spring Boot](#springBoot-helloWorld)
-5. [Docker Compose](#docker-compose-remove-unused-containers)
+3. [Spring Boot](#springBoot-helloWorld)
+4. [Docker Compose](#docker-compose-remove-unused-containers)
 
 
 ### Docker Installation
@@ -36,10 +34,21 @@
    # Saved images
     docker images
 ```
-#### 2. Stop and remove Container
+#### 2. Run, Stop and remove Container
 ```sh 
+   # Run 
+   ## 1.Single Container 
+	docker run -it --rm tomcat:8.0
+   ## 2. Single Container mapped to local computer port 
+	docker run -it --rm -p 8888:8080 tomcat:8.0
+   ## 3. Multiple Instance and mapped to different local Port
+        docker run -it --rm -p 8888:8080 --name devTomcat tomcat:8.0
+        docker run -it --rm -p 8889:8080 --name qaTomcat tomcat:8.0
+   ###### Note : devTomcat and qaTomcat are container name and first instance is mapped 8888 |and second one to 8889 port 
+
    # Stop 
     docker stop dreamy_pike
+
    # Remove 
     docker rm dreamy_pike 
    // dreamy_pike is a container name and can be replaced with id
@@ -78,19 +87,6 @@ app2    207MB (virtual 955MB)     Up 5 hours          tomcat8
 app3    10.6MB (virtual 126MB)    Up 2 days           nginx
 app4    39.1kB (virtual 115MB)    Up 3 weeks          nginx
 ```
-
- #### 7. Run Container
-```sh 
-   # 1.Single Container 
-	docker run -it --rm tomcat:8.0
-   # 2. Single Container mapped to local computer port 
-	docker run -it --rm -p 8888:8080 tomcat:8.0
-   # 3. Multiple Instance and mapped to different local Port
-        docker run -it --rm -p 8888:8080 --name devTomcat tomcat:8.0
-        docker run -it --rm -p 8889:8080 --name qaTomcat tomcat:8.0
-```
-###### Note : devTomcat and qaTomcat are container name and first instance is mapped 8888 |and second one to 8889 port 
-
 
 ### SpringBoot HelloWorld
  #### 1. Clone GIT SpringBoot Repository Project in Eclipse or IntelliJ IDE
