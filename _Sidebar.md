@@ -30,7 +30,8 @@
 * [Oracle][oracle]
 * [Norwegian][norwegian]
 * [C# Commands][c#]
-* [Tomcat][tomcat]
+* [Tomcat][tomcat] 
+* [Intellij][intellij]
 
 
 [home]: https://github.com/ashwin-shetty/Documents-Wiki/wiki
@@ -58,3 +59,4 @@
 [prerequisite-centos]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Prerequisite-Centos
 [tomcat]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Tomcat
 [git]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Git
+[intellij]: https://github.com/ashwin-shetty/Documents-Wiki/wiki/Intellij
