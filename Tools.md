@@ -32,4 +32,4 @@
 * Code should be merged only after Review
  
 #### Java 11 
-jdeps is Command line Static Dependency Checker
+jdeps is Command line Static Dependency Checker which helps to migrate from Java 8 to Java 11
