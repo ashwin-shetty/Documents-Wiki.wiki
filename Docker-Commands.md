@@ -7,8 +7,9 @@
     4. [Container Size](#4-check-container-size)
     5. [Reclaim Space](#5-reclaim-space)
     6. [Custom Table](#6-custom-table)
-3. [Spring Boot](#springBoot-helloWorld)
-4. [Docker Compose](#docker-compose-remove-unused-containers)
+3. [Push Image to Repo](#springBoot-helloWorld)
+4. [Spring Boot](#springBoot-helloWorld)
+5. [Docker Compose](#docker-compose-remove-unused-containers)
 
 
 ### Docker Installation
@@ -87,6 +88,20 @@ app2    207MB (virtual 955MB)     Up 5 hours          tomcat8
 app3    10.6MB (virtual 126MB)    Up 2 days           nginx
 app4    39.1kB (virtual 115MB)    Up 3 weeks          nginx
 ```
+
+### Push Image to Repo
+```sh 
+   ## 1.Login to Docker Repo 
+	docker login  mylocalrepo:8081
+   ## 2. To Re Tag iamge  
+	docker tag ashu/myapp:1.0.0  mylocalrepo:8081/ashu/myapp:1.0.0
+   ## 3. Push image to private Repo
+        docker push mylocalrepo:8081/ashu/myapp:1.0.0
+   ## 4 Remove Tag from local Repo
+        docker rmi mylocalrepo:8081/ashu/myapp:1.0.0
+
+   // Here we copy the image from public repo and add to our private repo
+```  
 
 ### SpringBoot HelloWorld
  #### 1. Clone GIT SpringBoot Repository Project in Eclipse or IntelliJ IDE
