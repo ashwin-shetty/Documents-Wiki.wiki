@@ -9,6 +9,7 @@
 * [6. To use Phython](#6-to-use-phython)
 * [7. Short Cut for SSH](#7-short-cut-for-ssh)
 * [8. Check File Size](#8-check-file-list-size)
+* [9. Check port is Open via Bash](#9-check-port-is-open-via-bash)
 
 
 ####  Basics 
@@ -98,6 +99,10 @@ python
 5.9G    /home/ashwin
 ``` 
 
+#### 9. Check port is Open via Bash
+```sh
+timeout 1 bash -c '</dev/tcp/example.local/389 && echo Port is open || echo Port is closed' || echo Connection timeout
+```
 
 
  ### Weblogic Domain Log File Location
