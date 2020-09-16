@@ -102,6 +102,8 @@ python
 #### 9. Check port is Open via Bash
 ```sh
 timeout 1 bash -c '</dev/tcp/example.local/389 && echo Port is open || echo Port is closed' || echo Connection timeout
+
+# timeout 1 bash -c '</dev/tcp/{ip-address}/{port} && echo Port is open || echo Port is closed' || echo Connection timeout
 ```
 
 
