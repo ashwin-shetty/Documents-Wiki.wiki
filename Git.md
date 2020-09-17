@@ -8,6 +8,7 @@
 * [1. Add multiple file](#add-multiple-file)
 * [2. Reset Single file](#reset-single-file)
 * [3. Change commit message](#change-commit-message)
+* [4. Viewing unpushed Git commits](#viewing-unpushed-git-commits)
 
 #### Git global setup
 ```ssh
@@ -60,3 +61,13 @@ git checkout HEAD -- index.txt
 ```ssh
 git commit --amend -m "New commit message."
 ```
+
+#### Viewing unpushed Git commits
+```ssh
+# Shows all unpushed commits 
+git log origin/master..HEAD
+
+# Shows all unpushed commits with differences.  
+git diff origin/master..HEAD
+```
+
