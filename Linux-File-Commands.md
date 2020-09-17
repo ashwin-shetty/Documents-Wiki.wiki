@@ -10,6 +10,7 @@
 * [7. Short Cut for SSH](#7-short-cut-for-ssh)
 * [8. Check File Size](#8-check-file-list-size)
 * [9. Check port is Open via Bash](#9-check-port-is-open-via-bash)
+* [10. Get Info about all Active Ports](#10-get-info-about-all-active-ports)
 
 
 ####  Basics 
@@ -104,6 +105,21 @@ python
 timeout 1 bash -c '</dev/tcp/example.local/389 && echo Port is open || echo Port is closed' || echo Connection timeout
 
 # timeout 1 bash -c '</dev/tcp/{ip-address}/{port} && echo Port is open || echo Port is closed' || echo Connection timeout
+```
+
+#### 10. Get Info about all Active Ports
+```sh
+[ashu@my-web01 ~]$ netstat -tulpn
+(No info could be read for "-p": geteuid()=107605419 but you should be root.)
+Active Internet connections (only servers)
+Proto Recv-Q Send-Q Local Address           Foreign Address         State       PID/Program name
+tcp        0      0 0.0.0.0:111             0.0.0.0:*               LISTEN      -
+tcp        0      0 0.0.0.0:22              0.0.0.0:*               LISTEN      -
+tcp        0      0 127.0.0.1:25            0.0.0.0:*               LISTEN      -
+tcp6       0      0 127.0.0.1:8005          :::*                    LISTEN      -
+tcp6       0      0 :::9000                 :::*                    LISTEN      -
+tcp6       0      0 :::8009                 :::*                    LISTEN      -
+tcp6       0      0 :::9001                 :::*                    LISTEN      -
 ```
 
 
