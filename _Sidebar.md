@@ -9,12 +9,12 @@
 * [Prerequisite Centos][prerequisite-centos]
 
 **Java**
-* [Java Streams][java-streams]
-* [Java Generics][java-generics]
-* [Java Threads][java-threads]
-* [Java Threads 2][java-concurrency]
-* [Java Miscellaneous][java-miscellaneous]
-* [Java Tools][java-tools]
+* [Streams][java-streams]
+* [Generics][java-generics]
+* [Threads][java-threads]
+* [Threads 2][java-concurrency]
+* [Miscellaneous][java-miscellaneous]
+* [Tools][java-tools]
 
 **Linux**
 * [Basic Command][linux]
