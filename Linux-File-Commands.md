@@ -32,6 +32,8 @@
 # Terminal Connected
  tty
 
+# ssh key location
+cd ~/.ssh
 ```
 
 #### 2. Update & Install
@@ -121,7 +123,6 @@ tcp6       0      0 :::9000                 :::*                    LISTEN      
 tcp6       0      0 :::8009                 :::*                    LISTEN      -
 tcp6       0      0 :::9001                 :::*                    LISTEN      -
 ```
-
 
  ### Weblogic Domain Log File Location
     /u01/app/oracle/fusion/user_projects/domains/qaserver/servers/clustername/logs/application.out	
