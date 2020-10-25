@@ -1,5 +1,5 @@
 ### Content
-* [1. Java Imports](#java-imports)
+* [1. Java Tips](#java-tips)
 * [2. Blocks](#blocks)
 * [3. Access Modifier](#access-modifier)
 * [4. Non-access modifiers](#non-access-modifiers)
@@ -7,7 +7,7 @@
 * [6. Nested Class](#nested-class)
 * [7. String](#string)
 
-### Java Imports
+### Java Tips
  1. **Default import** : String is in package java.lang. It is part of default import
 
 2. Best practice is to import specific class then using .*
