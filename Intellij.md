@@ -14,3 +14,5 @@
 | Class | Ctrl + N      |
 | File | Ctrl + Shift + N      |
 | Method | Ctrl + Shift + F      |
+| **Others**     |
+| Create Variable | Ctrl + Alt + V      |
