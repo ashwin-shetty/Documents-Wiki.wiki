@@ -14,8 +14,7 @@
 * [Threads][java-threads]
 * [Threads 2][java-concurrency]
 * [Miscellaneous][java-miscellaneous]
-* [Java-Exception-Handling][java-exception-handling]
-
+* [Java Exception Handling][java-exception-handling]
 * [Tools][java-tools]
 
 **Linux**
