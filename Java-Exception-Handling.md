@@ -1,14 +1,15 @@
 
 ### Content
 * [1. Exceptions](#exceptions)
-* [2. Checked Exceptions vs Unchecked Exceptions](#checked-exceptions-vs-unchecked-exceptions)
-* [3. Throwing the checked Exception](#throwing-the-checked-exception)
-* [4. Throwing an Exception - Runtime Exception](#throwing-an-exception---runtime-exception)
-* [5. Throwing the custom exception](#throwing-the-custom-exception)
-* [6. Try with resources](#try-with-resources)
-* [7. Exception handling best practice](#exception-handling-best-practice)
+* [2. Finally Block](#finally-block)
+* [3. Checked Exceptions vs Unchecked Exceptions](#checked-exceptions-vs-unchecked-exceptions)
+* [4. Throwing the checked Exception](#throwing-the-checked-exception)
+* [5. Throwing an Exception - Runtime Exception](#throwing-an-exception---runtime-exception)
+* [6. Throwing the custom exception](#throwing-the-custom-exception)
+* [7. Try with resources](#try-with-resources)
+* [8. Exception handling best practice](#exception-handling-best-practice)
 
-#### Exceptions
+#### Exceptions [_](#content) 
 Exceptions can be caused by bad code or due to environment or configuration issue. 
 
 Two keys of exception handling 
@@ -81,7 +82,35 @@ Two keys of exception handling
     }
 ```
 
+#### Finally Block  
+[_](#content) Whenever there a object creation and exception occurs then there is a leakage of objects because you are not closing the object.
+	That why you need to use Finally block which exchicutes even if there is exception occurs or not.
+```java	
+	public class FinallyRunner {
+    public static void main(String[] args) {
+        Scanner scanner =  null;
+        try {
+            scanner = new Scanner((System.in));
+            int[] n = {1, 2, 3, 4};
+            int number = n[0];
+        }
+        catch(ArrayIndexOutOfBoundsException ex){
+            ex.printStackTrace();
+        }
+        finally {
+            System.out.println("in final block");
+            scanner.close();
+        }
+        System.out.println("after final block");
+    }
+}
+```
 
+```
+	* Finally block will not be executed, when code in the finally block throws an exception or jvm crashes
+	* you can have try block followed by finally block without catch block.(here 'try' block executes code and finally helps in closing it)
+	* Try block without catch and finally will not compiled	
+```
 ####  Checked Exceptions vs Unchecked Exceptions
 ```java
 Exceptions hierarchy
@@ -181,7 +210,7 @@ a1.add(a2);
 ```
 
 #### Throwing the custom exception
-
+[_](#content)
 ```java
 package com.ashu.exceptions;
 
@@ -248,7 +277,7 @@ public class FinallyRunner {
 ```
 
 #### Exception handling best practice
-
+[_](#content)
 1. Never hide exceptions.
 2. Do not use it for flow control
 3. Think about the user.
