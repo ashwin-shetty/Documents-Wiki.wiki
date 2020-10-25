@@ -5,6 +5,7 @@
 * [4. Non-access modifiers](#non-access-modifiers)
 * [5. Enum](#enum) 
 * [6. Nested Class](#nested-class)
+* [7. String](#string)
 
 ### Java Imports
  1. **Default import** : String is in package java.lang. It is part of default import
@@ -248,4 +249,28 @@ public class NestedClassRunner {
         NestedClassRunner nestedClassRunner = new NestedClassRunner();
         NestedClassRunner.InnerClass innerClass = nestedClassRunner.new InnerClass();
         System.out.println(innerClass.method());
+```
+
+### String
+Find
+```java
+       1. character at particular index use str.charAt(i);
+       2. index of character then use str.indexOf('c');
+       3. substring then, str.subString(12, 15) where 15 higher limit is excluded;
+       4. starts with then , str.startsWith('T');
+       5. ends with, then str.endsWith("again");
+       6. contains some word , then str.contains("lot")- it returns true if its present
+       7. is empty or not then use str.isEmpty()
+       8. is equal(case sensitive) then, str.equals("value")- it returns ture or false
+       9. is equal ignore case(which is not case sensitive) - str.equalsIgnoreCase("value")
+```
+Concatenate
+```java
+      1. str.concat("this is again") [ original str does not change only it uses new string with old concatenates with new ones]
+      2. upper case, str.toUpperCase()
+      3. lower case, str.toLowerCase()
+      4. remove blank space in starting and ending sentence, str.trim()
+      5. join() method ex: str.join(",","a","b","c") => "a,b,c" - string seperated by comma
+      6. replace string : str.replace('a','z') => z        
+     String is immutable you can use string Builder(not thread safe) or StringBuffer(thread safe)
 ```
