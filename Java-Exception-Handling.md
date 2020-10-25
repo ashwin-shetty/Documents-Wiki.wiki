@@ -1,4 +1,3 @@
-# Java Exception Handling
 #### Exceptions
 Exceptions can be caused by bad code or due to environment or configuration issue. 
 Two keys of exception handling 
