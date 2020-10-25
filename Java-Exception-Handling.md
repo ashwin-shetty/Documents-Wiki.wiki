@@ -1,5 +1,6 @@
 #### Exceptions
 Exceptions can be caused by bad code or due to environment or configuration issue. 
+
 Two keys of exception handling 
    1. Friendly message to end user
    2. Enough information to Debug the problem
