@@ -126,3 +126,4 @@ Lower bounded wild card "Consumer Super" - If you need a List to consume T value
    System.out.println(numbers);
    //Result : [1, 1.0, 1.0, 1]
 ```
+ ##### Note: Commonly used generics is generics with types  and generics used with method
