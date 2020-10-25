@@ -3,7 +3,8 @@
 * [2. Blocks](#blocks)
 * [3. Access Modifier](#access-modifier)
 * [4. Non-access modifiers](#non-access-modifiers)
-* [5. Enum](#enum)
+* [5. Enum](#enum) 
+* [6. Nested Class](#nested-class)
 
 ### Java Imports
  1. **Default import** : String is in package java.lang. It is part of default import
@@ -208,7 +209,7 @@ enum  Season {
 ```
 
 ### Nested Class
-Nested Class  : A class inside a class is called is nestted.
+Nested Class  : A class inside a class is called is nested.
 Two types 
 1. Inner Class
 1. Static Nested class
