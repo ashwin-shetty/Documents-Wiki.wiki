@@ -7,7 +7,7 @@
 * [4. Date & Calendar](#4-date--calendar)
 * [5. Word count](#5-word-count-)
 * [6. To use Phython](#6-to-use-phython)
-* [7. Short Cut for SSH](#7-short-cut-for-ssh)
+* [7. SSH](#7-ssh)
 * [8. Check File Size](#8-check-file-list-size)
 * [9. Check port is Open via Bash](#9-check-port-is-open-via-bash)
 * [10. Get Info about all Active Ports](#10-get-info-about-all-active-ports)
@@ -85,7 +85,35 @@ Output :  1  5 38 /etc/system-release
 python   
  To exit python shell use exit() or ctrl+ D
 ``` 
-#### 7. Short Cut for SSH
+#### 7. SSH
+##### 1. Add SSH key
+```sh 
+ssh-keygen
+Generating public/private rsa key pair.
+Enter file in which to save the key (/home/ashu/.ssh/id_rsa): 
+Created directory '/home/ashu/.ssh'.
+Enter passphrase (empty for no passphrase): 
+Enter same passphrase again: 
+Your identification has been saved in /home/ashu/.ssh/id_rsa.
+Your public key has been saved in /home/ashu/.ssh/id_rsa.pub.
+# Result
+The key fingerprint is:
+SHA256:P+3UyVjQCSkUOOFzAr7lLdiPb9rDPebF7JCKofMi78Q ashu@localhost
+The key's randomart image is:
++---[RSA 2048]----+
+|    . . .+o...   |
+|   . o oo . .o . |
+|  . o o o.... o  |
+|   o o   o o .   |
+|  .   . R o o .  |
+| .   . C o + = . |
+|.E.  .+.A + + +  |
+|..    o*=+ +     |
+|      +B+.  .    |
++----[SHA256]-----+
+```
+
+##### 2. Short Cut for SSH
 ```sh 
  vi ~/.ssh/config
 -- 
