@@ -9,6 +9,7 @@
 * [2. Reset Single file](#reset-single-file)
 * [3. Change commit message](#change-commit-message)
 * [4. Viewing unpushed Git commits](#viewing-unpushed-git-commits)
+* [5. Delete a file](#delete-a-file)
 
 #### Git global setup
 ```ssh
@@ -71,3 +72,8 @@ git log origin/master..HEAD
 git diff origin/master..HEAD
 ```
 
+#### Delete a file
+```ssh
+git rm file1.txt
+git commit -m "remove file1.txt"
+```
