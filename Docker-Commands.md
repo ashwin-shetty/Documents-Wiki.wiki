@@ -103,6 +103,15 @@ app4    39.1kB (virtual 115MB)    Up 3 weeks          nginx
    // Here we copy the image from public repo and add to our private repo
 ```  
 
+
+### Target and Published
+```sh 
+target: the port inside the container
+published: the publicly exposed port
+protocol: the port protocol (tcp or udp)
+mode: host for publishing a host port on each node, or ingress for a swarm mode port to be load balanced.
+```
+
 ### SpringBoot HelloWorld
  #### 1. Clone GIT SpringBoot Repository Project in Eclipse or IntelliJ IDE
      git clone https://github.com/spring-guides/gs-spring-boot-docker.git
