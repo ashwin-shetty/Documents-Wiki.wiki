@@ -4,13 +4,19 @@
 * [2. Create a new repository](#create-a-new-repository)
 * [3. Push an existing folder](#push-an-existing-folder)
 * [4. Push an existing repository](#push-an-existing-git-repository)
-#### Commands
+
+#### Basic Command
+* [1. List all branch](#list-all-branch)
+* [2. Checkout branch from remote](#checkout-branch-from-remote)
+ 
+
+#### Miscellaneous Commands
 * [1. Add multiple file](#add-multiple-file)
 * [2. Reset Single file](#reset-single-file)
 * [3. Change commit message](#change-commit-message)
 * [4. Viewing unpushed Git commits](#viewing-unpushed-git-commits)
 * [5. Delete a file](#delete-a-file)
-* [6. List all branch](#list-all-branch)
+
 
 #### Git global setup
 ```ssh
@@ -87,4 +93,9 @@ git branch
 git branch -r
 # To see all local and remote branches
 git branch -a
+```
+
+#### Checkout branch from remote 
+```sh
+git checkout --track origin/release/v-1.0.0
 ```
