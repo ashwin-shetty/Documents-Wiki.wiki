@@ -10,6 +10,7 @@
 * [3. Change commit message](#change-commit-message)
 * [4. Viewing unpushed Git commits](#viewing-unpushed-git-commits)
 * [5. Delete a file](#delete-a-file)
+* [6. List all branch](#list-all-branch)
 
 #### Git global setup
 ```ssh
@@ -30,7 +31,7 @@ git push -u origin master
 ```
 
 #### Push an existing folder
-```ssh
+```sh
 cd existing_folder
 git init
 git remote add origin https://github.com/ashwin-shetty/***.git
@@ -49,12 +50,12 @@ git push -u origin --tags
 ```
 
 #### Add multiple file 
-```ssh
+```sh
 git add index.txt index2.txt index3.txt
 ```
 
 #### Reset single file
-```ssh
+```sh
 git checkout HEAD -- index.txt
 ```
 
@@ -73,7 +74,17 @@ git diff origin/master..HEAD
 ```
 
 #### Delete a file
-```ssh
+```sh
 git rm file1.txt
 git commit -m "remove file1.txt"
+```
+
+#### List all branch 
+```sh
+# To see local branches
+git branch
+# To see remote branches
+git branch -r
+# To see all local and remote branches
+git branch -a
 ```
