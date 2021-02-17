@@ -54,6 +54,21 @@ git remote add origin https://github.com/ashwin-shetty/***.git
 git push -u origin --all
 git push -u origin --tags
 ```
+#### List all branch 
+```sh
+# To see local branches
+git branch
+# To see remote branches
+git branch -r
+# To see all local and remote branches
+git branch -a
+```
+
+#### Checkout branch from remote 
+```sh
+git checkout --track origin/release/v-1.0.0
+```
+
 
 #### Add multiple file 
 ```sh
@@ -83,19 +98,4 @@ git diff origin/master..HEAD
 ```sh
 git rm file1.txt
 git commit -m "remove file1.txt"
-```
-
-#### List all branch 
-```sh
-# To see local branches
-git branch
-# To see remote branches
-git branch -r
-# To see all local and remote branches
-git branch -a
-```
-
-#### Checkout branch from remote 
-```sh
-git checkout --track origin/release/v-1.0.0
 ```
