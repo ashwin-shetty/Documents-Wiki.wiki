@@ -12,3 +12,13 @@ for reference
         "<f.st...... int/docker-compose.yml",
         ".d..t...... others/"
 ```
+
+### Ansible Test 
+```java
+ ansible all -m ping -i ansible_hosts -u ashu-user
+
+```
+### Run a command in all remote machine
+```java
+  ansible all -i ansible_hosts -u trafuser -a "df -h"
+```
