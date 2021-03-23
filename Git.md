@@ -8,7 +8,8 @@
 #### Basic Command
 * [1. List all branch](#list-all-branch)
 * [2. Checkout branch from remote](#checkout-branch-from-remote)
- 
+* [3. Checkout and Switch to Local Branch](#checkout-and-switch-to-local-branch)
+* [4. Delete Local Branch](#delete-local-branch) 
 
 #### Miscellaneous Commands
 * [1. Add multiple file](#add-multiple-file)
@@ -16,6 +17,7 @@
 * [3. Change commit message](#change-commit-message)
 * [4. Viewing unpushed Git commits](#viewing-unpushed-git-commits)
 * [5. Delete a file](#delete-a-file)
+
 
 
 #### Git global setup
@@ -67,6 +69,15 @@ git branch -a
 #### Checkout branch from remote 
 ```sh
 git checkout --track origin/release/v-1.0.0
+```
+
+#### Checkout and Switch to Local Branch 
+```sh
+git checkout master
+```
+#### Delete Local Branch 
+```sh
+git branch -d release/march-2021
 ```
 
 
