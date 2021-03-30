@@ -14,9 +14,10 @@
 #### Miscellaneous Commands
 * [1. Add multiple file](#add-multiple-file)
 * [2. Reset Single file](#reset-single-file)
-* [3. Change commit message](#change-commit-message)
-* [4. Viewing unpushed Git commits](#viewing-unpushed-git-commits)
-* [5. Delete a file](#delete-a-file)
+* [3. Undo/Reset Git Add](#undoreset-git-add)
+* [4. Change commit message](#change-commit-message)
+* [5. Viewing unpushed Git commits](#viewing-unpushed-git-commits)
+* [6. Delete a file](#delete-a-file)
 
 
 
@@ -85,6 +86,16 @@ git branch -d release/march-2021
 ```sh
 git add index.txt index2.txt index3.txt
 ```
+
+#### Undo/Reset Git Add
+```sh 
+-- all file
+git reset 
+
+-- single file
+git reset index.html
+```
+
 
 #### Reset single file
 ```sh
