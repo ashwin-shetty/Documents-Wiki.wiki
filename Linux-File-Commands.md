@@ -11,6 +11,7 @@
 * [8. Check File Size](#8-check-file-list-size)
 * [9. Check port is Open via Bash](#9-check-port-is-open-via-bash)
 * [10. Get Info about all Active Ports](#10-get-info-about-all-active-ports)
+* [11. Copy file from Remote](#11-copy-file-from-remote)
 
 
 ####  Basics 
@@ -150,6 +151,13 @@ tcp6       0      0 127.0.0.1:8005          :::*                    LISTEN      
 tcp6       0      0 :::9000                 :::*                    LISTEN      -
 tcp6       0      0 :::8009                 :::*                    LISTEN      -
 tcp6       0      0 :::9001                 :::*                    LISTEN      -
+```
+
+#### 11. Copy file from Remote
+```sh
+scp <remoteuser@hostname>:<remote_location> <local_location>
+
+scp ashu@mylinux:/opt/software/file1.txt ./copy-folder/
 ```
 
  ### Weblogic Domain Log File Location
