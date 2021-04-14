@@ -12,6 +12,7 @@
 * [9. Check port is Open via Bash](#9-check-port-is-open-via-bash)
 * [10. Get Info about all Active Ports](#10-get-info-about-all-active-ports)
 * [11. Copy file from Remote](#11-copy-file-from-remote)
+* [12. 7Z Usage](#12-7z-usage)
 
 
 ####  Basics 
@@ -158,6 +159,11 @@ tcp6       0      0 :::9001                 :::*                    LISTEN      
 scp <remoteuser@hostname>:<remote_location> <local_location>
 
 scp ashu@mylinux:/opt/software/file1.txt ./copy-folder/
+```
+
+#### 12. 7Z Usage
+```sh
+https://dannyda.com/2020/09/28/how-to-install-use-7zip-7-zip-in-ubuntu-20-04-lts-centos-8-linux-etc/
 ```
 
  ### Weblogic Domain Log File Location
