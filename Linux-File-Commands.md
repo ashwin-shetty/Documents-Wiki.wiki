@@ -13,6 +13,7 @@
 * [10. Get Info about all Active Ports](#10-get-info-about-all-active-ports)
 * [11. Copy file from Remote](#11-copy-file-from-remote)
 * [12. 7Z Usage](#12-7z-usage)
+* [13. Copy Files to Remote and Vice Versa](#13-copy-files-to-remote-and-vice-versa)
 
 
 ####  Basics 
@@ -55,6 +56,12 @@ yum groupinstall -y "X Window System" "MATE Desktop"
 ```sh
 # Check Folder Size
 du -hs folername
+
+# List file size in MB/GB 
+--MegaBytes 
+ls -l --block-size=M
+-- GigaBytes
+ls -l --block-size=G
 
 # Filter Filename from the list
 ls -d ashw*
@@ -164,6 +171,16 @@ scp ashu@mylinux:/opt/software/file1.txt ./copy-folder/
 #### 12. 7Z Usage
 ```sh
 https://dannyda.com/2020/09/28/how-to-install-use-7zip-7-zip-in-ubuntu-20-04-lts-centos-8-linux-etc/
+```
+
+#### 13. Copy Files to Remote and Vice Versa
+```sh
+-- Copy from remote to local current folder
+scp ashu@5.6.8.53:/mnt/localData/nginx.7z .
+
+-- Copy from local to remote
+scp nginx.7z  ashu@5.6.8.53:/opt/old-artifactory
+
 ```
 
  ### Weblogic Domain Log File Location
