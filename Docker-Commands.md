@@ -10,6 +10,7 @@
 3. [Push Image to Repo](#springBoot-helloWorld)
 4. [Spring Boot](#springBoot-helloWorld)
 5. [Docker Compose](#docker-compose-remove-unused-containers)
+6. [Delete Logs](#delete-logs)
 
 
 ### Docker Installation
@@ -123,3 +124,12 @@ mode: host for publishing a host port on each node, or ingress for a swarm mode 
 #### Docker Compose Remove unused Containers
      docker-compose rm -svf
 
+
+#### Delete Logs
+```sh
+-- Look for Containers size 
+du -sh /opt/docker/containers/* | sort -h
+
+-- Delete Logs
+cat /dev/null > /opt/docker/containers/78f3d/78f353-json.log 
+```
