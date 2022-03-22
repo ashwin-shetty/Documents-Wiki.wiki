@@ -14,6 +14,7 @@
 * [11. Copy file from Remote](#11-copy-file-from-remote)
 * [12. 7Z Usage](#12-7z-usage)
 * [13. Copy Files to Remote and Vice Versa](#13-copy-files-to-remote-and-vice-versa)
+* [14. SSH tunnels ](#14-ssh-tunnels)
 
 
 ####  Basics 
@@ -181,6 +182,13 @@ scp ashu@5.6.8.53:/mnt/localData/nginx.7z .
 -- Copy from local to remote
 scp nginx.7z  ashu@5.6.8.53:/opt/old-artifactory
 
+```
+
+#### 14. SSH tunnels
+```sh
+-- Copy from remote to local current folder
+ssh -L 15.3.1.18:9003:15.34.12.34:9003 ashu@15.34.12.34
+-- ssh -L <Local IP:port>:<Remote IP:port> <another server which has access to remote> 
 ```
 
  ### Weblogic Domain Log File Location
